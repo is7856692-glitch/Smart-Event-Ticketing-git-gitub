@@ -1,0 +1,38 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "hhee",
+      "request": "launch",
+      "mainClass": "hhee",
+      "projectName": "herof.java_dbd88048"
+    },
+    {
+      "type": "java",
+      "name": "hjh",
+      "request": "launch",
+      "mainClass": "hjh",
+      "projectName": "herof.java_dbd88048"
+    },
+    {
+      "name": "C/C++ Runner: Debug Session",
+      "type": "cppdbg",
+      "request": "launch",
+      "args": [],
+      "stopAtEntry": false,
+      "externalConsole": true,
+      "cwd": "c:/Users/is785/herof.java",
+      "program": "c:/Users/is785/herof.java/build/Debug/outDebug",
+      "MIMode": "gdb",
+      "miDebuggerPath": "gdb",
+      "setupCommands": [
+        {
+          "description": "Enable pretty-printing for gdb",
+          "text": "-enable-pretty-printing",
+          "ignoreFailures": true
+        }
+      ]
+    }
+  ]
+}
